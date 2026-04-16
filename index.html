@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Miles' Race Car Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game-shell">
+    <header class="top-bar">
+      <h1>Miles' Race Car Game</h1>
+      <div class="hud">
+        <div class="score-board">Score: <span id="score">0</span></div>
+        <div class="score-board">Speed: <span id="speed">0</span></div>
+      </div>
+    </header>
+
+    <section class="instructions">
+      Use Left/Right or A/D to steer, Up/Down to change speed, and Space to jump. Press Space to start or restart.
+    </section>
+
+    <section class="game-area">
+      <canvas id="gameCanvas" aria-label="Race car game canvas"></canvas>
+
+      <div id="startOverlay" class="overlay visible">
+        <div class="overlay-card">
+          <h2>Ready to Race?</h2>
+          <p>Dodge traffic, hop over hazards, and hang on through the curves.</p>
+          <button id="startButton" type="button">Start Game</button>
+          <p class="overlay-hint">Press Space to begin</p>
+        </div>
+      </div>
+
+      <div id="gameOverOverlay" class="overlay">
+        <div class="overlay-card">
+          <h2>Game Over</h2>
+          <p>Your score: <span id="finalScore">0</span></p>
+          <button id="restartButton" type="button">Restart</button>
+          <p class="overlay-hint">Press Space to race again</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
